@@ -17,17 +17,19 @@ date: 2026-09-02
 **Audience:** Hiring manager, mid-size communications agency
 
 ---
-<div style="position: relative; width: 100%; height: 600px; margin: 1em 0;">
-<iframe src="{{ '/files/test.pdf' | relative_url }}"
-style="width: 100%; height: 100%; border: 1px solid #ccc;"
-title="test pdf>
-</iframe>
-</div>
-<p><a href="{{ '/files/test.pdf' | relative_url }}" target="_blank">Open the presentation in a new tab ↗</a></p>
+
 **TO:** Search Committee, Communications Associate Position
 **FROM:** Robin Hokie
 **DATE:** September 2, 2026
 **RE:** Why hire a human communicator in 2026
+
+<div style="position: relative; width: 100%; height: 600px; margin: 1em 0;">
+<iframe src="{{ '/files/test.pdf' | relative_url }}"
+style="width: 100%; height: 100%; border: 1px solid #ccc;"
+title="test pdf">
+</iframe>
+</div>
+<p><a href="{{ '/files/test.pdf' | relative_url }}" target="_blank">Open the presentation in a new tab ↗</a></p>
 
 The question is fair: your agency can generate a first draft in under thirty seconds.
 Why pay a communicator to do what a language model does faster and cheaper?
