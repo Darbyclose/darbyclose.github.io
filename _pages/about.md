@@ -1,56 +1,34 @@
 ---
 permalink: /
-title: "About"
+title: "About Me"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN CONTENT. DO NOT SUBMIT ROBIN HOKIE'S WORDS.    -->
-<!-- ============================================================ -->
+Hi! I'm Darby Close. I'm originally from Atlanta, Georgia, and am currently a senior studying communication at Virginia Tech. I will be graduating in May 2027.
 
-I am a senior in the School of Communication at Virginia Tech, concentrating in
-strategic communication and digital media, set to graduate in May 2027. This portfolio
-covers my full four years in the major — from my first public speaking course as a
-freshman through CMST 4714: The Human Communicator in an Era of AI, the capstone-style
-course I am finishing this semester. It exists to answer a question I first ran into as
-an eighteen-year-old annoyed at my own Instagram feed, long before I had the vocabulary
-for it: what does a human communicator actually do that an AI cannot?
+A little bit about me outside of my major: I love music, comedy, meeting new people, and finding different ways to be creative. One of my favorite things about studying communication is how applicable it is to so many of my interests. Whether I'm performing improv, hosting a radio show, or working in marketing, I'm constantly learning about people and the different ways we connect.
 
-My short answer, after four years of coursework and, this semester, sitting with
-Shannon and Weaver, Escarpit, Hall, and Eco: a human communicator does not just
-transmit information. She produces meaning in a specific social and historical context,
-for a specific reader, in full awareness that her words will be interpreted,
-reinterpreted, and — now — processed by systems that have their own intentions about
-what content should reach which audience.
+## Outside the Classroom
 
-That last part is what CMST 4714 calls *intentio algorithmi*. Understanding it does not
-make me pessimistic about my field. It makes me clearer about what I am actually being
-hired to do — and looking back at my earlier coursework, I can see I was circling this
-question long before I had a name for it.
+I'm the president of Virginia Tech's Improv Club, which has been one of my favorite parts of my college experience. Improv has taught me a lot about leadership, collaboration, listening, and being comfortable with the unexpected. I love that you can walk onto a stage with absolutely no idea what is going to happen and create something with the people around you.
 
-## What I bring
+Music is also a huge part of my life. I'm a DJ at WUVT, Virginia Tech's student-run radio station, where I also serve as the Director of PR and Social Media. Being involved with WUVT has allowed me to combine my love of music with my interest in communication. I love discovering new music, sharing it with other people, and being part of a community that appreciates music as much as I do.
 
-Alongside my coursework, I have spent two years as a writer and content coordinator for
-a regional nonprofit focused on housing equity, and I interned for a summer with a
-mid-size marketing agency where I watched a content team adopt AI drafting tools and
-spend more time editing for tone than they had previously spent writing. Both
-experiences show up directly in this portfolio: as course projects that used them as
-real case studies, and as the practical experience that keeps my theoretical arguments
-honest.
+## Professional Experience
 
-## This portfolio
+I currently work as a brand ambassador for Anheuser-Busch at Virginia Tech. Through this position, I've developed an interest in sales, marketing, and brand activation. One of my favorite parts of the job is getting to meet new people and build relationships throughout the Blacksburg community. I've loved my experience working with Anheuser-Busch and hope to continue exploring opportunities within the company after graduation.
 
-The work below is organized chronologically by academic year, from my first public
-speaking course as a freshman to the AI analysis memos and presentation I produced this
-fall in CMST 4714. None of it is a polished final product — each piece is a document of
-thinking in progress at a particular point in my education, and read together they are
-meant to show development, not just a final semester's output. The revision history of
-this repository shows how the CMST 4714 pieces specifically developed.
+## Communication in an Era of AI
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE. START YOUR OWN ABOUT PAGE ABOVE THIS LINE.  -->
-<!-- ============================================================ -->
+During my senior year, I've spent a lot of time thinking about the role of artificial intelligence in communication. While I recognize that AI can be a useful tool, I'm interested in what we might lose when we begin relying on it to think, create, and communicate for us.
+
+As someone who loves music, comedy, and creative expression, I believe the process of creating something is just as valuable as the final product. Some of the most valuable things I've learned have come from making mistakes, trying something new, and working with other people.
+
+## About This Portfolio
+
+This portfolio is a collection of work from my four years at Virginia Tech. It includes projects from different areas of communication and reflects how my interests and understanding of communication have developed throughout college.
+
+I hope that through exploring this portfolio, you get to know a little more about me, both as a communicator and as a person!
