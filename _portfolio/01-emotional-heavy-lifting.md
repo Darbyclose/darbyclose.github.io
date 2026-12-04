@@ -4,7 +4,7 @@ excerpt: "Exploring the value of human effort, empathy, and creativity in an era
 collection: portfolio
 ---
 
-**Senior Capstone Research Paper | Fall 2026**
+**Senior Capstone Research Paper — Fall 2026**
 
 *The Human Communicator in an Era of AI — Virginia Tech*
 
