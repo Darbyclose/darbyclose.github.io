@@ -1,34 +1,218 @@
 ---
 permalink: /
-title: "About Me"
-author_profile: true
+title: ""
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
 
-Hi! I'm Darby Close. I'm originally from Atlanta, Georgia, and am currently a senior studying communication at Virginia Tech. I will be graduating in May 2027.
+<style>
+.personal-home {
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #344A32;
+}
 
-A little bit about me outside of my major: I love music, comedy, meeting new people, and finding different ways to be creative. One of my favorite things about studying communication is how applicable it is to so many of my interests. Whether I'm performing improv, hosting a radio show, or working in marketing, I'm constantly learning about people and the different ways we connect.
+.home-intro {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 45px;
+  align-items: center;
+  padding: 35px 0 45px;
+}
 
-## Outside the Classroom
+.home-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: #922F65;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
 
-I'm the president of Virginia Tech's Improv Club, which has been one of my favorite parts of my college experience. Improv has taught me a lot about leadership, collaboration, listening, and being comfortable with the unexpected. I love that you can walk onto a stage with absolutely no idea what is going to happen and create something with the people around you.
+.home-intro h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: normal;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 0 0 25px;
+  color: #344A32;
+}
 
-Music is also a huge part of my life. I'm a DJ at WUVT, Virginia Tech's student-run radio station, where I also serve as the Director of PR and Social Media. Being involved with WUVT has allowed me to combine my love of music with my interest in communication. I love discovering new music, sharing it with other people, and being part of a community that appreciates music as much as I do.
+.home-intro h1 span {
+  color: #922F65;
+}
 
-## Professional Experience
+.home-intro p {
+  font-size: 17px;
+  line-height: 1.8;
+}
 
-I currently work as a brand ambassador for Anheuser-Busch at Virginia Tech. Through this position, I've developed an interest in sales, marketing, and brand activation. One of my favorite parts of the job is getting to meet new people and build relationships throughout the Blacksburg community. I've loved my experience working with Anheuser-Busch and hope to continue exploring opportunities within the company after graduation.
+.home-portrait {
+  background: #D6E4B5;
+  padding: 12px;
+}
 
-## Communication in an Era of AI
+.home-portrait img {
+  width: 100%;
+  display: block;
+}
 
-During my senior year, I've spent a lot of time thinking about the role of artificial intelligence in communication. While I recognize that AI can be a useful tool, I'm interested in what we might lose when we begin relying on it to think, create, and communicate for us.
+.home-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 25px;
+  font-size: 14px;
+}
 
-As someone who loves music, comedy, and creative expression, I believe the process of creating something is just as valuable as the final product. Some of the most valuable things I've learned have come from making mistakes, trying something new, and working with other people.
+.home-contact a {
+  color: #922F65;
+  text-decoration: none;
+  border-bottom: 1px solid #E6A3C3;
+}
 
-## About This Portfolio
+.home-section {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  padding: 40px 0;
+  border-top: 1px solid #B8C69B;
+}
 
-This portfolio is a collection of work from my four years at Virginia Tech. It includes projects from different areas of communication and reflects how my interests and understanding of communication have developed throughout college.
+.home-section-number {
+  color: #922F65;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
 
-I hope that through exploring this portfolio, you get to know a little more about me, both as a communicator and as a person!
+.home-section h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: normal;
+  line-height: 1.2;
+  margin: 0;
+  border: none;
+  color: #344A32;
+}
+
+.home-section p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-top: 0;
+}
+
+.home-button {
+  display: inline-block;
+  background: #344A32;
+  color: #F9F6E9 !important;
+  padding: 12px 23px;
+  border-radius: 25px;
+  text-decoration: none !important;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.home-button:hover {
+  background: #922F65;
+}
+
+@media (max-width: 700px) {
+  .home-intro {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .home-portrait {
+    max-width: 280px;
+  }
+
+  .home-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 30px 0;
+  }
+
+  .home-section h2 {
+    font-size: 26px;
+  }
+}
+</style>
+
+<div class="personal-home">
+
+  <div class="home-intro">
+    <div>
+      <div class="home-eyebrow">
+        Virginia Tech · Class of 2027
+      </div>
+
+      <h1>Hi, I'm<br><span>Darby Close.</span></h1>
+
+      <p>I'm originally from Atlanta, Georgia, and am a senior at Virginia Tech studying Communication with a minor in Sociology. I'm a naturally curious and creative person who loves meeting new people, taking on new challenges, and getting involved in just about anything I can. Throughout college, I've had the opportunity to explore many of my interests, from marketing and public relations to music and comedy.</p>
+
+      <div class="home-contact">
+        <a href="mailto:close.darby@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/darby-close" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="{{ '/cv/' | relative_url }}">Résumé</a>
+      </div>
+    </div>
+
+    <div class="home-portrait">
+      <img src="{{ '/images/bio-photo.jpg' | relative_url }}" alt="Darby Close">
+    </div>
+  </div>
+
+  <section class="home-section">
+    <div>
+      <div class="home-section-number">01</div>
+      <h2>Outside the Classroom</h2>
+    </div>
+
+    <div>
+      <p>I'm the president of Virginia Tech's Improv Club, which has been one of my favorite parts of my college experience. Improv has taught me a lot about leadership, collaboration, listening, and being comfortable with the unexpected. I love that you can walk onto a stage with absolutely no idea what is going to happen and create something with the people around you.</p>
+
+      <p>Music is also a huge part of my life. I'm a DJ at WUVT, Virginia Tech's student-run radio station, where I also serve as the Director of PR and Social Media. Being involved with WUVT has allowed me to combine my love of music with my interest in communication. I love discovering new music, sharing it with other people, and being part of a community that appreciates music as much as I do.</p>
+
+      <p>I've also been a member of Alpha Delta Pi throughout my time at Virginia Tech. Outside of my campus involvement, I enjoy baking, arts and crafts, and spending time with my friends.</p>
+    </div>
+  </section>
+
+  <section class="home-section">
+    <div>
+      <div class="home-section-number">02</div>
+      <h2>Professional Experience</h2>
+    </div>
+
+    <div>
+      <p>I currently work as a brand ambassador for Anheuser-Busch at Virginia Tech. Through this position, I've developed an interest in sales, marketing, and brand activation. One of my favorite parts of the job is getting to meet new people and build relationships throughout the Blacksburg community.</p>
+
+      <p>I previously worked as a football recruiting intern with Virginia Tech Athletics, where I gained experience in event coordination, logistics, and working with recruits and their families.</p>
+
+      <p>As I approach graduation, I'm excited to continue exploring opportunities in marketing, public relations, and brand activation.</p>
+
+      <a class="home-button" href="{{ '/cv/' | relative_url }}">View my résumé &#8599;</a>
+    </div>
+  </section>
+
+  <section class="home-section">
+    <div>
+      <div class="home-section-number">03</div>
+      <h2>About This Portfolio</h2>
+    </div>
+
+    <div>
+      <p>This portfolio is a collection of my academic, professional, and creative work throughout my four years at Virginia Tech. It includes projects ranging from academic research and interactive website design to video production and social media.</p>
+
+      <p>Each project represents a different interest of mine and reflects how my skills and understanding of communication have developed throughout college.</p>
+
+      <p>I hope that through exploring this portfolio, you get to know a little more about me, both as a communicator and as a person!</p>
+
+      <a class="home-button" href="{{ '/portfolio/' | relative_url }}">Explore my portfolio &#8599;</a>
+    </div>
+  </section>
+
+</div>
