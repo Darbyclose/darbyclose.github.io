@@ -4,7 +4,7 @@ excerpt: "An interactive website exploring what happens to our individual voices
 collection: portfolio
 ---
 
-**Interactive Website | Fall 2026**
+**Interactive Website — Fall 2026**
 
 *The Human Communicator in an Era of AI — Virginia Tech*
 
