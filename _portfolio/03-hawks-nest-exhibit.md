@@ -4,7 +4,7 @@ excerpt: "An interactive exhibit proposal combining historical research, experie
 collection: portfolio
 ---
 
-**Public History Interpretation Project | Fall 2026**
+**Public History Interpretation Project — Fall 2026**
 
 ## About the Project
 
