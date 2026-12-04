@@ -1,11 +1,12 @@
-/* Personal Portfolio — Pistachio & Raspberry */
+/* Personal Portfolio — Vintage Hokie */
 
 :root {
-  --cream: #F9F6E9;
-  --pistachio: #D6E4B5;
-  --pink: #E6A3C3;
-  --raspberry: #922F65;
-  --forest: #344A32;
+  --cream: #F8F2E5;
+  --beige: #E6CFB5;
+  --maroon: #722C40;
+  --orange: #CF702F;
+  --brown: #392E29;
+  --border: #D8C2AA;
 }
 
 /* Global colors */
@@ -13,21 +14,21 @@
 html,
 html[data-theme],
 body {
-  --global-base-color: #344A32;
-  --global-bg-color: #F9F6E9;
-  --global-text-color: #344A32;
-  --global-text-color-light: #52644B;
-  --global-link-color: #922F65;
-  --global-link-color-hover: #344A32;
-  --global-link-color-visited: #922F65;
-  --global-masthead-link-color: #344A32;
-  --global-masthead-link-color-hover: #922F65;
-  --global-footer-bg-color: #D6E4B5;
-  --global-border-color: #D6E4B5;
-  --global-dark-border-color: #B8C69B;
+  --global-base-color: var(--brown);
+  --global-bg-color: var(--cream);
+  --global-text-color: var(--brown);
+  --global-text-color-light: #78665C;
+  --global-link-color: var(--maroon);
+  --global-link-color-hover: var(--orange);
+  --global-link-color-visited: var(--maroon);
+  --global-masthead-link-color: var(--cream);
+  --global-masthead-link-color-hover: var(--beige);
+  --global-footer-bg-color: var(--maroon);
+  --global-border-color: var(--beige);
+  --global-dark-border-color: var(--border);
 
-  background-color: #F9F6E9 !important;
-  color: #344A32 !important;
+  background-color: var(--cream) !important;
+  color: var(--brown) !important;
 }
 
 body {
@@ -35,7 +36,7 @@ body {
   line-height: 1.65;
 }
 
-/* Navigation bar */
+/* Navigation */
 
 .masthead,
 .masthead__inner-wrap,
@@ -46,32 +47,31 @@ body {
 .masthead__menu-item.selected a,
 ul.visible-links,
 ul.visible-links li {
-  background: #D6E4B5 !important;
-  background-color: #D6E4B5 !important;
+  background: var(--maroon) !important;
 }
 
 .masthead {
-  border-bottom: 1px solid #B8C69B;
+  border-bottom: 4px solid var(--orange);
 }
 
 .masthead::after {
-  background: #E6A3C3 !important;
+  background: var(--orange) !important;
 }
 
 .greedy-nav a,
 .greedy-nav .visible-links a,
 .greedy-nav button {
-  color: #344A32 !important;
+  color: var(--cream) !important;
   font-weight: 600;
 }
 
 .greedy-nav a:hover,
 .greedy-nav .visible-links a:hover {
-  color: #922F65 !important;
+  color: var(--beige) !important;
 }
 
 .greedy-nav .visible-links a:before {
-  background: #922F65 !important;
+  background: var(--orange) !important;
 }
 
 .masthead__menu-item--lg a {
@@ -83,28 +83,29 @@ ul.visible-links li {
 .navicon,
 .navicon::before,
 .navicon::after {
-  background: #344A32 !important;
+  background: var(--cream) !important;
 }
 
 .greedy-nav .hidden-links {
-  background: #D6E4B5 !important;
+  background: var(--maroon) !important;
 }
 
 .greedy-nav .hidden-links a {
-  color: #344A32 !important;
+  color: var(--cream) !important;
 }
 
 .greedy-nav .hidden-links a:hover {
-  background: #E6A3C3 !important;
+  background: var(--orange) !important;
+  color: var(--brown) !important;
 }
 
-/* Headings and typography */
+/* Typography */
 
 h1, h2, h3, h4,
 .page__title,
 .archive__item-title {
   font-family: Georgia, "Times New Roman", serif;
-  color: #344A32 !important;
+  color: var(--maroon) !important;
 }
 
 .page__title {
@@ -114,7 +115,7 @@ h1, h2, h3, h4,
 }
 
 .page__content h2 {
-  border-bottom: 1px solid #B8C69B;
+  border-bottom: 1px solid var(--border);
   padding-bottom: 10px;
 }
 
@@ -122,23 +123,23 @@ h1, h2, h3, h4,
 .archive,
 .sidebar,
 .author__content {
-  color: #344A32 !important;
+  color: var(--brown) !important;
 }
 
 a {
-  color: #922F65;
+  color: var(--maroon);
 }
 
 a:hover {
-  color: #344A32;
+  color: var(--orange);
 }
 
-/* Profile sidebar */
+/* Profile */
 
 .author__name {
   font-family: Georgia, serif;
   font-size: 23px;
-  color: #344A32 !important;
+  color: var(--maroon) !important;
 }
 
 .author__bio {
@@ -147,82 +148,136 @@ a:hover {
 }
 
 .author__avatar img {
-  border: 3px solid #E6A3C3 !important;
+  border: 3px solid var(--orange) !important;
   padding: 4px;
 }
 
 .author__urls {
-  background: #F9F6E9 !important;
+  background: var(--cream) !important;
 }
 
 .author__urls a,
 .author__urls li {
-  color: #344A32 !important;
+  color: var(--brown) !important;
+}
+
+/* Homepage */
+
+.personal-home {
+  color: var(--brown) !important;
+}
+
+.home-eyebrow {
+  color: var(--maroon) !important;
+}
+
+.home-intro h1 {
+  color: var(--brown) !important;
+}
+
+.home-intro h1 span {
+  color: var(--maroon) !important;
+}
+
+.home-portrait {
+  background: var(--orange) !important;
+}
+
+.home-contact a {
+  color: var(--maroon) !important;
+  border-color: var(--orange) !important;
+}
+
+.home-section {
+  border-color: var(--border) !important;
+}
+
+.home-section-number {
+  color: #A84D19 !important;
+}
+
+.home-section h2 {
+  color: var(--maroon) !important;
 }
 
 /* Buttons */
 
 .btn,
-button.btn {
-  background: #344A32 !important;
-  color: #F9F6E9 !important;
+button.btn,
+.home-button {
+  background: var(--maroon) !important;
+  color: var(--cream) !important;
   border: none;
   border-radius: 25px;
 }
 
-.btn:hover {
-  background: #922F65 !important;
-  color: #FFFFFF !important;
+.btn:hover,
+.home-button:hover {
+  background: var(--orange) !important;
+  color: var(--brown) !important;
 }
 
-/* Portfolio projects */
+/* Portfolio */
 
 .project-item {
-  border-color: #B8C69B !important;
+  border-color: var(--border) !important;
 }
 
 .project-item h2 a {
-  color: #344A32 !important;
+  color: var(--maroon) !important;
 }
 
 .project-item h2 a:hover {
-  color: #922F65 !important;
+  color: var(--orange) !important;
 }
 
 .project-number {
   font-family: Georgia, serif;
+  color: var(--maroon) !important;
+  background: var(--beige) !important;
 }
 
 .project-category {
-  color: #922F65 !important;
+  color: var(--maroon) !important;
+}
+
+.project-link {
+  background: var(--maroon) !important;
+  color: var(--cream) !important;
+}
+
+.project-link:hover {
+  background: var(--orange) !important;
+  color: var(--brown) !important;
 }
 
 /* WUVT project */
 
 .wuvt-stat-number {
-  color: #922F65 !important;
+  color: var(--maroon) !important;
 }
 
 .wuvt-stats {
-  border-color: #B8C69B !important;
+  border-color: var(--border) !important;
 }
 
 .wuvt-socials a {
-  background: #D6E4B5;
-  color: #344A32 !important;
+  background: var(--beige) !important;
+  color: var(--maroon) !important;
   border: none !important;
   border-radius: 25px !important;
 }
 
 .wuvt-socials a:hover {
-  background: #E6A3C3 !important;
+  background: var(--orange) !important;
+  color: var(--brown) !important;
 }
 
 /* Interactive website button */
 
 a[href="https://darbyclose.github.io/comm-primer/"] {
-  background-color: #344A32 !important;
-  color: #F9F6E9 !important;
+  background-color: var(--maroon) !important;
+  color: var(--cream) !important;
   border-radius: 25px !important;
 }
 
@@ -231,27 +286,28 @@ a[href="https://darbyclose.github.io/comm-primer/"] {
 .page__footer {
   position: relative !important;
   bottom: auto !important;
-  background: #D6E4B5 !important;
-  color: #344A32 !important;
-  border-top: 1px solid #B8C69B;
+  background: var(--maroon) !important;
+  color: var(--cream) !important;
+  border-top: 4px solid var(--orange);
 }
 
-.page__footer a {
-  color: #344A32 !important;
+.page__footer a,
+.page__footer-copyright {
+  color: var(--cream) !important;
 }
 
-/* Extra details */
+/* Details */
 
 ::selection {
-  background: #E6A3C3;
-  color: #344A32;
+  background: var(--beige);
+  color: var(--maroon);
 }
 
 hr {
-  border-color: #B8C69B;
+  border-color: var(--border);
 }
 
-/* Mobile layout */
+/* Mobile */
 
 @media (max-width: 600px) {
   .page__title {
