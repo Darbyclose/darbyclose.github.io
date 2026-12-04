@@ -7,10 +7,11 @@ author_profile: false
 
 <style>
 .portfolio-intro {
-  background: #D6E4B5;
-  color: #344A32;
+  background: var(--beige);
+  color: var(--brown);
   padding: 30px;
   border-radius: 8px;
+  border-left: 5px solid var(--orange);
   margin-bottom: 30px;
 }
 
@@ -19,7 +20,7 @@ author_profile: false
   font-size: 36px;
   margin: 0 0 12px;
   border: none;
-  color: #344A32;
+  color: var(--maroon);
 }
 
 .portfolio-intro p {
@@ -33,7 +34,7 @@ author_profile: false
   grid-template-columns: 60px 1fr;
   gap: 22px;
   padding: 30px 0;
-  border-bottom: 1px solid #B8C69B;
+  border-bottom: 1px solid var(--border);
 }
 
 .project-number {
@@ -43,14 +44,11 @@ author_profile: false
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: #E6A3C3;
-  color: #344A32;
+  background: var(--beige) !important;
+  color: var(--maroon) !important;
+  border: 2px solid var(--orange);
   font-family: Georgia, serif;
   font-size: 23px;
-}
-
-.project-item:nth-child(even) .project-number {
-  background: #D6E4B5;
 }
 
 .project-category {
@@ -58,7 +56,7 @@ author_profile: false
   font-weight: 600;
   letter-spacing: 1.8px;
   text-transform: uppercase;
-  color: #922F65;
+  color: var(--maroon);
   margin-bottom: 8px;
 }
 
@@ -71,7 +69,7 @@ author_profile: false
 }
 
 .project-item h2 a {
-  color: #344A32;
+  color: var(--maroon);
   text-decoration: none;
 }
 
@@ -83,8 +81,8 @@ author_profile: false
 
 .project-link {
   display: inline-block;
-  background: #D6E4B5;
-  color: #344A32 !important;
+  background: var(--maroon);
+  color: var(--cream) !important;
   border-radius: 25px;
   padding: 8px 18px;
   font-size: 13px;
@@ -94,7 +92,8 @@ author_profile: false
 }
 
 .project-link:hover {
-  background: #E6A3C3;
+  background: var(--orange);
+  color: var(--brown) !important;
 }
 
 @media (max-width: 600px) {
