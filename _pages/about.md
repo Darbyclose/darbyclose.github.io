@@ -140,6 +140,55 @@ redirect_from:
     font-size: 26px;
   }
 }
+.home-contact {
+  align-items: flex-start;
+}
+
+.email-dropdown {
+  font-size: 14px;
+}
+
+.email-dropdown summary {
+  cursor: pointer;
+  list-style: none;
+  color: var(--maroon);
+  border-bottom: 1px solid var(--orange);
+  display: inline-block;
+}
+
+.email-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.email-dropdown summary::after {
+  content: " ▾";
+}
+
+.email-dropdown[open] summary::after {
+  content: " ▴";
+}
+
+.email-dropdown .email-options {
+  display: none;
+}
+
+.email-dropdown[open] .email-options {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 12px;
+}
+
+.email-options a {
+  font-size: 13px;
+}
+
+.email-address {
+  font-size: 12px;
+  color: var(--brown);
+}
+  
 </style>
 
 <div class="personal-home">
