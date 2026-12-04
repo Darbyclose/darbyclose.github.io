@@ -155,10 +155,27 @@ redirect_from:
       <p>I'm originally from Atlanta, Georgia, and am a senior at Virginia Tech studying Communication with a minor in Sociology. I'm a naturally curious and creative person who loves meeting new people, taking on new challenges, and getting involved in just about anything I can. Throughout college, I've had the opportunity to explore many of my interests, from marketing and public relations to music and comedy.</p>
 
       <div class="home-contact">
-        <a href="mailto:close.darby@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/darby-close" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="{{ '/cv/' | relative_url }}">Résumé</a>
-      </div>
+
+  <details class="email-dropdown">
+    <summary>Email Me</summary>
+
+    <div class="email-options">
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=close.darby@gmail.com" target="_blank" rel="noopener">Gmail ↗</a>
+
+      <a href="https://outlook.office.com/mail/deeplink/compose?to=close.darby@gmail.com" target="_blank" rel="noopener">Outlook ↗</a>
+
+      <a href="mailto:close.darby@gmail.com">Mail App ↗</a>
+
+      <span class="email-address">close.darby@gmail.com</span>
+    </div>
+  </details>
+
+  <a href="https://www.linkedin.com/in/darby-close" target="_blank" rel="noopener">LinkedIn</a>
+
+  <a href="{{ '/cv/' | relative_url }}">Résumé</a>
+
+</div>
+
     </div>
 
     <div class="home-portrait">
