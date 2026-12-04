@@ -8,9 +8,11 @@ collection: portfolio
 
 ## About the Project
 
-For this project, I developed a proposal for an interactive exhibit about the Hawks Nest Tunnel Disaster. Rather than simply presenting visitors with historical information, I wanted to create an experience that would encourage them to consider what life looked like for the men who worked on the tunnel.
+I developed this project for my Appalachian Communities class as part of my Sociology minor at Virginia Tech. I wanted to include this project in my portfolio because it represents another area I am passionate about: advocacy, education, and spreading awareness about issues that are often overlooked.
 
-I designed the exhibit with visitors of Hawks Nest State Park in mind. Many people visiting the park may not know its history, so I wanted to present this information in a way that was approachable, engaging, and respectful of the workers and their families.
+For this project, I developed a proposal for an interactive exhibit about the Hawks Nest Tunnel Disaster. Rather than simply presenting historical information, I wanted to create an experience that would encourage visitors to consider the social, racial, and economic circumstances that shaped the lives of the men who worked on the tunnel.
+
+One reason I chose to minor in Sociology was my interest in understanding people, social inequalities, and the communities we live in. This project gave me the opportunity to bring my studies in Sociology and Communication together by finding creative ways to educate others and bring attention to a piece of history that many people are unfamiliar with.
 
 ## The Exhibit Concept
 
