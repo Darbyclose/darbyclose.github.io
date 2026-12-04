@@ -7,56 +7,67 @@ redirect_from:
   - /resume
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN CV. DO NOT SUBMIT ROBIN HOKIE'S CREDENTIALS.   -->
-<!-- ============================================================ -->
-
-{% include base_path %}
+[Email Me](mailto:close.darby@gmail.com) | [LinkedIn](https://www.linkedin.com/in/darby-close)
 
 ## Education
 
-**Virginia Tech**, Blacksburg, VA
-B.A. in Communication, expected May 2027
-Concentration: Strategic Communication and Digital Media
-Minor: Tech for Humanity
+**Virginia Tech** — Blacksburg, VA
+
+B.A. in Communication, Minor in Sociology  
+Expected Graduation: May 2027
+
+- GPA: 3.55
+- Dean's List (2023–2026)
+- Virginia Tech Merit Scholarship
+- Relevant coursework: Professional Communication, Interpersonal Communication, Communication Issues of Diversity
 
 ## Professional Experience
 
-**Content Coordinator** — Blacksburg Housing Equity Coalition (2024–present)
-- Write and edit community newsletters, grant narratives, and social media content
-- Developed plain-language guide to housing assistance programs (2,400 words,
-  translated into Spanish with assistance from bilingual staff)
-- Introduced an editorial workflow for AI-assisted drafting with disclosure standards
+### Anheuser-Busch
 
-**Content Writing Intern** — Roanoke Valley Marketing Group (Summer 2024)
-- Drafted web copy, email campaigns, and blog posts for six regional clients
-- Participated in agency-wide transition to AI drafting tools; contributed to internal
-  style guide update addressing AI-generated content review
+**Brand Ambassador** | August 2026–Present
 
-## Skills
+- Visit local accounts to provide product samples and promotional materials, engaging consumers to increase brand awareness and visibility.
+- Develop relationships with restaurant staff and consumers to strengthen brand recognition and encourage product loyalty.
+- Collaborate with Virginia Eagle sales representatives to support local accounts and assist with sales and distribution operations.
 
-- Writing and editing for multiple registers and audiences
-- Markdown, GitHub Pages, basic HTML
-- APA and AP style
-- HokieAI, ChatGPT (disclosure-compliant use)
-- Spanish (conversational)
+### Improv at Virginia Tech
 
-## Coursework Represented in This Portfolio
+**President** | September 2024–Present
 
-- CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
-- CMST 4544: Public Relations Campaigns (Junior, Spring 2026)
-- CMST 3614: Organizational Communication (Junior, Fall 2025)
-- CMST 3054: Digital Media Writing (Sophomore, Fall 2024)
-- CMST 2074: Interpersonal Communication (Freshman, Spring 2024)
-- CMST 1016: Introduction to Public Speaking (Freshman, Fall 2023)
+- Coordinate rehearsals and performances, including scheduling, reservations, and logistics for a 14-member troupe.
+- Emcee and perform in live improv shows attended by approximately 150 paying audience members.
+- Develop newer talent through organized practice sessions and coaching.
 
-## Additional Relevant Coursework
+### WUVT-FM
 
-- CMST 3224: Communication Theory
-- ENGL 2024: AI and Writing
-- PHIL 1404: Ethics and Technology
+**Director of Public Relations and Social Media / Radio Disc Jockey** | October 2023–Present
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE. REPLACE WITH YOUR OWN CV ABOVE THIS LINE.   -->
-<!-- ============================================================ -->
+- Design and execute Instagram and TikTok content plans, increasing Instagram reach to approximately 200,000 monthly views and growing followers by 17% on Instagram and 14% on TikTok.
+- Serve on the station's 21-member leadership board, supporting programming, policy, and communication decisions for 1,000 club members.
+- Host live radio broadcasts, preparing content in advance to deliver clear, audience-focused messaging.
+
+### Virginia Tech Athletics
+
+**Football Recruiting Intern** | March 2024–August 2025
+
+- Hosted visiting recruits and families during campus visits, managing security and transportation at home games in compliance with NCAA rules.
+- Coordinated operations for approximately 20 coaches and staff, overseeing travel logistics and recruit photoshoots.
+- Organized game-day recruitment events for 200+ visitors, including tailgate logistics, facility tours, and interactions with top prospects.
+
+### Playa Bowls
+
+**Team Member** | September 2025–Present
+
+- Named Employee of the Month for consistently demonstrating reliability, exemplary customer service, and strong time management.
+
+## Skills and Certifications
+
+- Notary Public — Virginia and Georgia (2024–2028)
+- Adobe Premiere and Lightroom
+- Analytical Writing and Editing
+- Microsoft 365
+
+## Interests
+
+Baking the world's best homemade pie crust, arts and crafts, Yahtzee, and Scattergories.
