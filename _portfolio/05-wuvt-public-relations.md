@@ -128,9 +128,9 @@ My responsibilities include creating social media content, promoting station eve
 
 ## Selected Social Media Content
 
-One of my favorite parts of this role is having the creative freedom to develop content that reflects WUVT's personality. I enjoy experimenting with different ideas, humor, trends, and editing styles while creating content that connects with our audience.
+One of my favorite parts of this role is having the creative freedom to produce content that reflects WUVT's personality. I love coming up with original ideas, experimenting with humor and trends, and finding creative ways to engage with our audience.
 
-Below are some examples of social media content I have worked on.
+Below are five examples of videos I created for WUVT's social media platforms. These videos showcase my creativity, video production and editing skills, and ability to develop content that aligns with the station's identity.
 
 <div class="wuvt-videos">
 
