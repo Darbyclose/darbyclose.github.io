@@ -99,7 +99,7 @@ collection: portfolio
 }
 </style>
 
-**Director of Public Relations & Social Media | Radio DJ**
+**Director of Public Relations & Social Media — Radio DJ**
 
 ## About My Role
 
